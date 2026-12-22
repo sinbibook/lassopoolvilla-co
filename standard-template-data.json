@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-11-26T07:31:05.418752241Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-22T05:35:17.512742248Z",
     "templateType": "trip_c2",
     "propertyId": "29c22319-d678-49db-9fb5-9d68be5ccda6",
     "homepageId": "01a1e260-1c98-7c1a-8c52-15876659299b"
@@ -2509,7 +2509,30 @@
         }
       },
       "popup": {
-        "popups": [ ]
+        "popups": [
+          {
+            "id": "fb35f0e2-3ed5-4c8c-876e-dbf87fcccfd4",
+            "link": "",
+            "title": "",
+            "images": [
+              {
+                "id": "01a29c3f-2c86-7786-af21-2834e6c1ade3",
+                "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1e260-1c98-7c1a-8c52-15876659299b/popup/1797917715195-9h7er379oy.jpg",
+                "sortOrder": 0,
+                "description": "",
+                "isSelected": true,
+                "blockId": "fb35f0e2-3ed5-4c8c-876e-dbf87fcccfd4"
+              }
+            ],
+            "slider": false,
+            "videos": [ ],
+            "enabled": true,
+            "endDate": null,
+            "sortOrder": 0,
+            "startDate": null,
+            "description": ""
+          }
+        ]
       },
       "theme": {
         "font": {
